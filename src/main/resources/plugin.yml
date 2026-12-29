@@ -1,0 +1,10 @@
+name: NewYearMansion
+version: 1.0.0
+main: com.eduproxx29.newyear.NewYearMansion
+api-version: '1.21'
+author: EDUPROXX29
+description: Evento de Año Nuevo 2027 con zona pacífica en la Mansión Celestial y fuegos artificiales.
+commands:
+  anonuevo:
+    description: Controla el evento de Año Nuevo 2027
+    usage: /anonuevo <iniciar|ir|mensaje|stop|status>
